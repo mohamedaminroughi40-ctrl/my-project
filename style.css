@@ -1,7 +1,11 @@
 h1{
+    display: inline;
+    margin-left: 20px;
    color: brown; 
    background-color: red;
    text-decoration: underline;
+   text-decoration-color: blue;
+   
 }
 body{
     background-color: darkgreen;
